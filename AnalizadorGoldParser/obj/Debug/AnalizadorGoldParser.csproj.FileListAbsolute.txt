@@ -1,0 +1,14 @@
+C:\Users\Fra01\OneDrive\Desktop\Programacion Web\AnalizadorGoldParser\AnalizadorGoldParser\bin\Debug\gramatica.cgt
+C:\Users\Fra01\OneDrive\Desktop\Programacion Web\AnalizadorGoldParser\AnalizadorGoldParser\bin\Debug\AnalizadorGoldParser.exe.config
+C:\Users\Fra01\OneDrive\Desktop\Programacion Web\AnalizadorGoldParser\AnalizadorGoldParser\bin\Debug\AnalizadorGoldParser.exe
+C:\Users\Fra01\OneDrive\Desktop\Programacion Web\AnalizadorGoldParser\AnalizadorGoldParser\bin\Debug\AnalizadorGoldParser.pdb
+C:\Users\Fra01\OneDrive\Desktop\Programacion Web\AnalizadorGoldParser\AnalizadorGoldParser\bin\Debug\CalithaLib.dll
+C:\Users\Fra01\OneDrive\Desktop\Programacion Web\AnalizadorGoldParser\AnalizadorGoldParser\bin\Debug\GoldParserEngine.dll
+C:\Users\Fra01\OneDrive\Desktop\Programacion Web\AnalizadorGoldParser\AnalizadorGoldParser\obj\Debug\AnalizadorGoldParser.csproj.AssemblyReference.cache
+C:\Users\Fra01\OneDrive\Desktop\Programacion Web\AnalizadorGoldParser\AnalizadorGoldParser\obj\Debug\AnalizadorGoldParser.Form1.resources
+C:\Users\Fra01\OneDrive\Desktop\Programacion Web\AnalizadorGoldParser\AnalizadorGoldParser\obj\Debug\AnalizadorGoldParser.Properties.Resources.resources
+C:\Users\Fra01\OneDrive\Desktop\Programacion Web\AnalizadorGoldParser\AnalizadorGoldParser\obj\Debug\AnalizadorGoldParser.csproj.GenerateResource.cache
+C:\Users\Fra01\OneDrive\Desktop\Programacion Web\AnalizadorGoldParser\AnalizadorGoldParser\obj\Debug\AnalizadorGoldParser.csproj.CoreCompileInputs.cache
+C:\Users\Fra01\OneDrive\Desktop\Programacion Web\AnalizadorGoldParser\AnalizadorGoldParser\obj\Debug\Analizad.D17ED293.Up2Date
+C:\Users\Fra01\OneDrive\Desktop\Programacion Web\AnalizadorGoldParser\AnalizadorGoldParser\obj\Debug\AnalizadorGoldParser.exe
+C:\Users\Fra01\OneDrive\Desktop\Programacion Web\AnalizadorGoldParser\AnalizadorGoldParser\obj\Debug\AnalizadorGoldParser.pdb
